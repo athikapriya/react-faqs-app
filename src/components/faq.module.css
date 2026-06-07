@@ -1,0 +1,54 @@
+.faq-card{
+  background:white;
+  border-radius:16px;
+  padding:20px;
+  margin-bottom:16px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.08);
+  transition:all 0.3s ease;
+}
+
+.faq-card:hover{
+  transform:translateY(-3px);
+}
+
+.faq-header{
+  cursor:pointer;
+}
+
+.faq-header h5{
+  margin:0;
+  font-size:1.1rem;
+  font-weight:600;
+}
+
+.faq-btn{
+  border:none;
+  background:#2563eb;
+  color:white;
+  width:30px;
+  height:30px;
+  border-radius:50%;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.faq-icon {
+  transition: transform 0.4s ease;
+  font-size: 1rem;
+}
+
+.rotate {
+  transform: rotate(180deg);
+}
+
+.faq-body{
+  margin-top:15px;
+  padding-top:15px;
+  border-top:1px solid #e2e8f0;
+}
+
+.faq-body p{
+  margin:0;
+  line-height:1.7;
+  color:#475569;
+}
